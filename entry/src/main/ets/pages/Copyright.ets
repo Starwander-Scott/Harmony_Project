@@ -8,24 +8,40 @@
 @Entry
 @Component
 struct Copyright {
-  build(){
-    Row(){
-      Column(){
-        Image($r("app.media.authorAvatar")).width(128).height(128).border({
+  @Builder
+  private buildProfile(name: string, mail: string, avatar: Resource) {
+    Column() {
+      Image(avatar)
+        .width(128)
+        .height(128)
+        .border({
           width: 2,
           color: "#255BFF",
           radius: 64
         })
-        Text("Ericple")
-          .fontSize(24)
-          .margin(12)
-          .fontWeight(FontWeight.Bold)
-          .fontColor('black')
-        Text("Email: dev@peercat.cn")
-          .fontColor('black')
-          .margin(12)
-          .fontColor('black')
-      }.width('100%')
-    }.height('100%').backgroundColor('white')
+      Text(name)
+        .fontSize(24)
+        .margin(12)
+        .fontWeight(FontWeight.Bold)
+        .fontColor('black')
+      Text("Email: " + mail)
+        .fontSize(14)
+        .fontColor('black')
+    }
+    .width('100%')
+    .alignItems(HorizontalAlign.Center)
+    .padding({ top: 8, bottom: 8 })
+  }
+
+  build() {
+    Column() {
+      this.buildProfile("Li Hao", "lh18860021463@sjtu.edu.cn", $r("app.media.li"))
+      this.buildProfile("Chen Yincheng", "cycsjtuer@sjtu.edu.cn", $r("app.media.chen"))
+    }
+    .padding({ top: 24, bottom: 24, left: 16, right: 16 })
+    .justifyContent(FlexAlign.SpaceEvenly)
+    .width('100%')
+    .height('100%')
+    .backgroundColor('white')
   }
 }

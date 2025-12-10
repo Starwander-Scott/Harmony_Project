@@ -78,7 +78,9 @@ export struct PageEntries {
             }.height(12).width(48)
           }.width(48).alignItems(HorizontalAlign.Center)
         }.backgroundColor(Color.Transparent).borderRadius(8).onClick(() => {
-          promptAction.showToast({ message: "待开发" })
+          router.pushUrl({
+            url: "pages/EconomicChartPage"
+          });
         })
 
         Button({ type: ButtonType.Normal }) {

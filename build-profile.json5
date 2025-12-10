@@ -1,12 +1,31 @@
 {
   "app": {
     "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\cycsjtuer\\.ohos\\config\\default_oh-bill_j1lz8X7Naf63sAVX3tZGexFQy6Ktl5mgcHas9ArADcc=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B5CAB98F376096E7C325B89E19C103E7DEE4F8D13084DE65DCBA718DC7F1F0228A1C6B967F818EB",
+          "profile": "C:\\Users\\cycsjtuer\\.ohos\\config\\default_oh-bill_j1lz8X7Naf63sAVX3tZGexFQy6Ktl5mgcHas9ArADcc=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\cycsjtuer\\.ohos\\config\\default_oh-bill_j1lz8X7Naf63sAVX3tZGexFQy6Ktl5mgcHas9ArADcc=.p12",
+          "storePassword": "0000001BB8353DD88397BDD86BCA7121EA1696F86403D2F9F108D7B70718F989893ABCA1B629262DBE267F"
+        }
+      }
     ],
     "products": [
       {
         "name": "default",
         "signingConfig": "default",
+        //"compatibleSdkVersion": "4.0.0(10)",
+        "compileSdkVersion": "5.1.0(18)",
+        //指定HarmonyOS应用/服务编译时的版本
         "compatibleSdkVersion": "4.0.0(10)",
+        //指定HarmonyOS应用/服务兼容的最低版本。版本号需改为"4.0.0(10)"，注意使用英文.和()
+        "targetSdkVersion": "5.1.0(18)",
+        //指定HarmonyOS应用/服务目标版本。若没有设置，默认为compatibleSdkVersion
         "runtimeOS": "HarmonyOS"
       }
     ]
